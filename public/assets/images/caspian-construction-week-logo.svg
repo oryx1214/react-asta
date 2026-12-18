@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 180" role="img" aria-labelledby="title">
+  <title id="title">Caspian Construction Week</title>
+  <g transform="translate(12 18)">
+    <path fill="#7d3a83" d="M45 0h62l36 36v62l-36 36H45L9 98V36z"/>
+    <path fill="#ed258b" d="M49 12h21v27H35V26zM76 12h21l14 14v13H76zM20 42h15v26H12V50zM41 45h29v29H41zM76 45h35v29H76zM12 76h23v26H20L12 94zM41 80h29v29H41zM76 80h35v14l-14 14H76z"/>
+    <path fill="#00a7e0" d="M45 49h21v21H45zM80 49h21v21H80zM45 84h21v21H45zM80 84h21v21H80z"/>
+  </g>
+  <g fill="#713979" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="33">
+    <text x="170" y="70">CASPIAN</text>
+    <text x="170" y="106">CONSTRUCTION</text>
+    <text x="170" y="142">WEEK</text>
+  </g>
+</svg>
