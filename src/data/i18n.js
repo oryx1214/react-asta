@@ -167,6 +167,28 @@ const bakuEnergyWeekSlug = '1-iyun-tarixinde-baki-ekspo-merkezinde-baki-enerji-h
 
 const newsBase = [
   {
+    slug: 'bakida-ii-azerbaycan-beynelxalq-investisiya-forumu-kechirilib',
+    date: { az: '25 sentyabr 2026', en: '25 September 2026', ru: '25 сентября 2026' },
+    image: 'aiif-2026.jpg',
+    body: {
+      az: [
+        '25–26 sentyabr 2026-cı il tarixlərində Azərbaycan Respublikasının Prezidenti cənab İlham Əliyevin himayəsi altında Bakıda II Azərbaycan Beynəlxalq İnvestisiya Forumu (AIIF 2026) keçirilib.',
+        '“Parçalanmış dünyada etimadın bərpası: Cənubi Qafqaz qlobal bağlantı və investisiya sabitliyinin dayağı kimi” mövzusuna həsr olunan forum beynəlxalq investorları, dövlət qurumlarını, maliyyə institutlarını və biznes nümayəndələrini bir araya gətirib.',
+        'Forum qlobal investisiya imkanlarının müzakirəsi, beynəlxalq əməkdaşlığın genişləndirilməsi və yeni tərəfdaşlıq əlaqələrinin qurulması üçün mühüm platforma rolunu oynayıb.',
+      ],
+      en: [
+        'The 2nd Azerbaijan International Investment Forum (AIIF 2026) was held in Baku on 25–26 September 2026 under the patronage of the President of the Republic of Azerbaijan, Ilham Aliyev.',
+        'Dedicated to the theme “Rebuilding Trust in a Fragmented World: The South Caucasus as a Pillar of Global Connectivity and Investment Stability,” the forum brought together international investors, government agencies, financial institutions and business representatives.',
+        'The forum served as an important platform for discussing global investment opportunities, expanding international cooperation and building new partnerships.',
+      ],
+      ru: [
+        '25–26 сентября 2026 года в Баку под патронажем Президента Азербайджанской Республики Ильхама Алиева состоялся II Азербайджанский международный инвестиционный форум (AIIF 2026).',
+        'Форум, посвященный теме «Восстановление доверия в раздробленном мире: Южный Кавказ как опора глобальной взаимосвязанности и инвестиционной стабильности», объединил международных инвесторов, государственные органы, финансовые институты и представителей бизнеса.',
+        'Форум стал важной площадкой для обсуждения глобальных инвестиционных возможностей, расширения международного сотрудничества и формирования новых партнерских связей.',
+      ],
+    },
+  },
+  {
     slug: 'adex-2026-ve-securex-caspian-sergilerinin-achilishi-kechirilib',
     date: { az: '30 sentyabr 2026', en: '30 September 2026', ru: '30 сентября 2026' },
     image: 'adex-securex-caspian-2026.jpg',
@@ -261,6 +283,7 @@ const newsBase = [
 
 const newsCopy = {
   az: [
+    ['Bakıda II Azərbaycan Beynəlxalq İnvestisiya Forumu keçirilib', 'II Azərbaycan Beynəlxalq İnvestisiya Forumu Bakıda 25–26 sentyabr 2026-cı il tarixlərində keçirilib.'],
     ['ADEX 2026 və Securex Caspian sərgiləri açılıb', 'Sentyabrın 30-da Bakı Ekspo Mərkəzində Qafqaz regionunun ən iri hərbi-texnoloji platformalarından biri olan və dünya müdafiə sənayesinin aparıcı şirkətlərini bir araya gətirən ADEX 2026 - 6-cı Azərbaycan Beynəlxalq Müdafiə və Securex Caspian - 15-ci Beynəlxalq “Daxili təhlükəsizlik, Mühafizə və Xilasetmə texnikası” Sərgilərinin açılışı keçirilib.'],
     ['1 iyun tarixində Bakı Ekspo Mərkəzində Bakı Enerji Həftəsi (Baku Energy Week) öz işinə başlayıb', 'Bakı Ekspo Mərkəzində üç mühüm tədbiri birləşdirən “Bakı Enerji Həftəsi”nə start verilib: Caspian Oil and Gas, Caspian Power və Bakı Enerji Forumu. Həftə çərçivəsində TransLogistica Caspian sərgisi də keçirilir.'],
     ['Bugündən etibarən Bakı Ekspo Mərkəzində “7-ci Yerli Şirkətlərin Tanıtım Sərgisi” öz işinə başlayıb', 'Sərgidə inşaat, qida, İKT, təhsil, sənaye, kənd təsərrüfatı, logistika, tekstil və digər sahələrdə fəaliyyət göstərən 300-dən çox yerli şirkətin məhsul və xidmətləri nümayiş olunur.'],
@@ -274,6 +297,7 @@ const newsCopy = {
     ['ASTA UFI tərəfindən sərgi auditi aparmaq hüququnu alıb', 'Assosiasiya Azərbaycanda sərgi statistikalarının auditini aparmaq hüququ əldə edib.'],
   ],
   en: [
+    ['2nd Azerbaijan International Investment Forum held in Baku', 'The 2nd Azerbaijan International Investment Forum was held in Baku on 25–26 September 2026.'],
     ['ADEX 2026 and Securex Caspian exhibitions opened', 'On 30 September, the ADEX 2026 - 6th Azerbaijan International Defence Exhibition and Securex Caspian — the 15th International Exhibition “Homeland Security, Protection and Rescue Equipment” Exhibition opened its doors at the Baku Expo Center.'],
     ['On June 1, Baku Expo Center hosted the opening of Baku Energy Week', 'Baku Energy Week opened at Baku Expo Center, bringing together Caspian Oil and Gas, Caspian Power and the Baku Energy Forum. TransLogistica Caspian is also being held within the framework of the week.'],
     ['The 7th Local Companies Promotion Exhibition has officially opened today at the Baku Expo Center', 'More than 300 local companies operating in construction, food production, ICT, education, industry, agriculture, logistics, textiles and other fields are presenting their products and services.'],
@@ -287,6 +311,7 @@ const newsCopy = {
     ['ASTA received the right from UFI to conduct exhibition audits', 'The association obtained the right to audit exhibition statistics in Azerbaijan.'],
   ],
   ru: [
+    ['В Баку состоялся II Азербайджанский международный инвестиционный форум', 'II Азербайджанский международный инвестиционный форум прошел в Баку 25–26 сентября 2026 года.'],
     ['Открылись выставки ADEX 2026 и Securex Caspian', '30 сентября в Баку Экспо Центре начала работу 6-я Азербайджанская Международная Оборонная Выставка ADEX 2026 и 15-я Международная Выставка «Внутренняя безопасность, Охрана и Спасательная техника» Securex Caspian.'],
     ['1 июня в Баку Экспо Центре стартовала Бакинская энергетическая неделя', 'В Баку Экспо Центре стартовала Baku Energy Week, объединившая Caspian Oil and Gas, Caspian Power и Бакинский энергетический форум. В рамках недели также проходит выставка TransLogistica Caspian.'],
     ['Сегодня в Баку Экспо Центре начала работу 7-я Выставка продвижения местных компаний', 'На выставке представлены продукция и услуги более 300 местных компаний из сфер строительства, пищевой промышленности, ИКТ, образования, промышленности, сельского хозяйства, логистики, текстиля и других направлений.'],
