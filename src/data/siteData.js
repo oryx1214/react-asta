@@ -146,6 +146,12 @@ export const calendarItems = [
   ['32-ci Bakı Enerji Forumu', { az: '2 - 3 iyun 2027', en: '2 - 3 June 2027', ru: '2 - 3 июня 2027' }, 'www.bakuenergyforum.az', 'https://www.bakuenergyforum.az/', 'ERA_CMS_IMG_72_1736165311.png'],
   ['15-ci Yubiley Xəzər Beynəlxalq Təmiz Enerji Sərgisi', { az: '2 - 4 iyun 2027', en: '2 - 4 June 2027', ru: '2 - 4 июня 2027' }, 'www.caspianpower.az', 'https://www.caspianpower.az/', 'ERA_CMS_IMG_86_1736165246.webp'],
   ['24-cü Xəzər Beynəlxalq Nəqliyyat, Tranzit və Logistika Sərgisi', { az: '2 - 4 iyun 2027', en: '2 - 4 June 2027', ru: '2 - 4 июня 2027' }, 'www.translogistica.az', 'https://www.translogistica.az/', 'ERA_CMS_IMG_94_1736164972.webp'],
+  ['Caspian Construction Week', { az: '12 - 14 oktyabr 2027', en: '12 - 14 October 2027', ru: '12 - 14 октября 2027' }, 'www.caspianconstructionweek.az', 'https://caspianconstructionweek.az/', 'promo-expo-logo.png'],
+  ['32-ci Azərbaycan Beynəlxalq İnşaat Sərgisi', { az: '12 - 14 oktyabr 2027', en: '12 - 14 October 2027', ru: '12 - 14 октября 2027' }, 'www.bakubuild.az', 'https://www.bakubuild.az/', 'ERA_CMS_IMG_98_1693566859.png'],
+  ['19-cu Beynəlxalq İstilik, Havalandırma, Kondisionerləşdirmə, Su təchizatı, Santexnika və Üzgüçülük Hovuzu Sərgisi', { az: '12 - 14 oktyabr 2027', en: '12 - 14 October 2027', ru: '12 - 14 октября 2027' }, 'www.aquatherm.az', 'https://www.aquatherm.az/', 'ERA_CMS_IMG_82_1741593966.jpg'],
+  ['7-ci Azərbaycan Beynəlxalq Qarabağın Bərpa, Yenidənqurma və İnkişafı Sərgisi', { az: '12 - 14 oktyabr 2027', en: '12 - 14 October 2027', ru: '12 - 14 октября 2027' }, 'www.rebuildgarabagh.az', 'https://www.rebuildgarabagh.az/', 'ERA_CMS_IMG_27_1693570322.png'],
+  ['6-cı Xəzər Beynəlxalq Plastik və Polimer Sənayesi Sərgisi', { az: '12 - 14 oktyabr 2027', en: '12 - 14 October 2027', ru: '12 - 14 октября 2027' }, 'www.plastex.az', 'https://www.plastex.az/', 'ERA_CMS_IMG_79_1768383932.jpg'],
+  ['15-ci Yubiley Xəzər Beynəlxalq Yol İnfrastrukturu və İctimai Nəqliyyat Sərgisi', { az: '12 - 14 oktyabr 2027', en: '12 - 14 October 2027', ru: '12 - 14 октября 2027' }, 'www.roadtraffic.az', 'https://www.roadtraffic.az/', 'ERA_CMS_IMG_35_1706711657.png'],
   ['1-ci Azərbaycan Beynəlxalq Həyat Tərzi və İstehlak Sənayeləri Sərgisi', { az: '18 - 20 noyabr 2027', en: '18 - 20 November 2027', ru: '18 - 20 ноября 2027' }, 'www.lifex.az', 'https://lifex.az/', 'lifex-logo.webp'],
 ];
 
